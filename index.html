@@ -1,0 +1,31 @@
+<div class="nav">
+  <button id="tab-home" class="active" onclick="showScreen('home')">الرئيسية</button>
+  <button id="tab-about" onclick="showScreen('about')">عن العربية</button>
+  <button id="tab-game" onclick="showScreen('game')">اللعبة</button>
+</div>
+
+<section id="home" class="screen active">
+  <p>منصّة تفاعلية تحتفي بالعربية الفصحى واللهجة السعودية بروح بدوية معاصرة، تجمع بين الصوت، المعنى، والتحدي.</p>
+  <button class="btn btn-gold" onclick="speak('أهلاً بك في فصاحة نجد، عمل الطالبتين نجد خالد الحارثي ورغد تركي الربيعي.')">
+    استمع لحديث العربية
+  </button>
+  <button class="btn btn-green" onclick="showScreen('game')">ابدأ لعبة سؤال وجواب</button>
+</section>
+
+<section id="about" class="screen">
+  <h2 style="color:var(--primary);margin-top:0;">العربية: لسان البادية والمنبر</h2>
+  <p id="aboutText">
+    من مجالس الشعر في النفود إلى المنصات الرقمية، تحفظ العربية إيقاعها: فصحى ترفع البيان، ولهجة سعودية تفيض بالكرم والاختصار.
+  </p>
+  <button class="btn btn-gold" onclick="speak(document.getElementById('aboutText').innerText)">
+    انطق النص صوتيًا
+  </button>
+</section>
+
+<section id="game" class="screen">
+  <div class="score" id="scoreBar">النقاط: 0 | السؤال 1 من 3</div>
+  <div id="questionText" style="font-size:18px;font-weight:700;color:var(--primary);"></div>
+  <div id="optionsBox"></div>
+  <div class="feedback" id="feedback"></div>
+  <button class="btn btn-green" onclick="nextQuestion()">السؤال التالي</button>
+</section>
